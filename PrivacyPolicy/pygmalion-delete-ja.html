@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#132b52">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'self'; font-src data:; script-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="robots" content="noindex">
+<title>アカウント削除 · ピグマリオン | CandLE</title>
+<link rel="alternate" hreflang="ko" href="pygmalion-delete.html">
+<link rel="alternate" hreflang="en" href="pygmalion-delete-en.html">
+<link rel="alternate" hreflang="es" href="pygmalion-delete-es.html">
+<link rel="alternate" hreflang="ja" href="pygmalion-delete-ja.html">
+<link rel="alternate" hreflang="zh-Hans" href="pygmalion-delete-zh-hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="pygmalion-delete-zh-hant.html">
+<link rel="stylesheet" href="pygmalion.css">
+<script defer src="guide.js"></script></head>
+<body id="top" class="delete"><div class="blueprint" aria-hidden="true"></div><a class="skip" href="#main">本文へ</a><header><div class="row"><a class="choice back" href="../home-ja.html"><span class="caption">ご利用案内</span></a><details class="language"><summary class="choice" aria-label="言語を選択"><span class="caption">言語を選択</span><span lang="ja">日本語</span></summary><nav class="choices"><a class="choice" lang="ko" hreflang="ko" href="pygmalion-delete.html"><span class="caption">한국어</span></a><a class="choice" lang="en" hreflang="en" href="pygmalion-delete-en.html"><span class="caption"><span class="letters small"><span class="accessible">English</span><span aria-hidden="true"><i class="smallE"></i><i class="smallN"></i><i class="smallG"></i><i class="smallL"></i><i class="smallI"></i><i class="smallS"></i><i class="smallH"></i></span></span></span></a><a class="choice" lang="es" hreflang="es" href="pygmalion-delete-es.html"><span class="caption">Español</span></a><a class="choice" lang="ja" hreflang="ja" href="pygmalion-delete-ja.html" aria-current="page"><span class="caption">日本語</span></a><a class="choice" lang="zh-Hans" hreflang="zh-Hans" href="pygmalion-delete-zh-hans.html"><span class="caption">简体中文</span></a><a class="choice" lang="zh-Hant" hreflang="zh-Hant" href="pygmalion-delete-zh-hant.html"><span class="caption">繁體中文</span></a></nav></details></div></header>
+<main id="main"><div class="frame"><div class="plaque"><span class="caption">ご利用案内</span></div><div class="sheet"><div class="lead"><h1>アカウント削除</h1><p>ピグマリオンのオンラインアカウントと関連する記録を削除します。</p><span class="draft">検討案・施行前</span>
+      <p><a class="unreleased" href="#email">ウェブ削除コードは準備中です。メールで申請できます。</a></p></div>
+      <div class="notice"><p>オンラインプロフィール、ランキング、クエスト記録、共有マップは削除後に復元できません。端末のセーブデータ、プラットフォームアカウント、別のクラウド保存データ、購入に伴う権利は残ります。</p><p>処理中はログインできません。SteamとSTOVEでは、以前の認証が失効するまで少なくとも約65分かかります。処理完了後にログインすると、新しいアカウントで始まります。</p><p>法令や紛争対応に必要な記録を別途保管することがあります。 <a href="pygmalion-ja.html#retention">記録別の保管期間を確認</a></p>
+      <p id="status-link" hidden><a href="#status">削除状況を確認</a></p></div><section id="code-section" data-enabled="false" hidden><h2>ウェブ削除コード</h2><p>ゲームの設定 → ご利用案内 → アカウント削除 → ウェブ削除コードを選択してください。発行後はオフラインに切り替わります。コードは10分以内に1回だけ使え、再ログインすると無効になります。</p>
+      <p id="transfer">最終確認後に使い捨てコードを米国のFirebaseサーバーに送信し、アカウントを確認します。</p><p id="preview" hidden>プレビューではサーバーに送信しません。</p>
+      <label for="code">使い捨てコード（22文字）</label>
+      <input type="password" id="code" autocomplete="off" autocapitalize="off" spellcheck="false" autocorrect="off" aria-describedby="transfer response">
+      <div class="row"><button type="button" class="choice" id="review"><span class="caption">申請内容を確認</span></button></div></section>
+      <p tabindex="-1" role="status" id="response" data-pending="送信中です。" data-accepted="削除申請を受理しました。オンライン記録を削除しています。完了までログインできません。" data-invalid="コードが無効か期限切れです。ゲームで再発行してください。" data-later="試行回数が上限に達しました。しばらくしてから新しいコードでお試しください。" data-manual="本人確認が必要です。下のメール申請をご利用ください。" data-uncertain="受理を確認できませんでした。再申請の前に下のメールで状況をお問い合わせください。" data-notsent="プレビューのため、削除申請は送信していません。"></p><section id="status" hidden><h2>削除状況を確認</h2>
+      <div id="issued" hidden><p>受付番号を安全に保管してください。このページを離れると再表示されません。</p><output id="receipt-number" dir="ltr"></output></div><p>申請時の受付番号で削除完了後7日間まで確認できます。番号は他人に教えず保管してください。</p>
+      <label for="receipt">22文字の受付番号</label><input id="receipt" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" autocorrect="off" aria-describedby="result">
+      <div class="row"><button type="button" class="choice" id="lookup"><span class="caption">状況を確認</span></button></div>
+      <p id="result" role="status" data-invalid="英数字、ハイフン、アンダースコアの22文字で入力してください。" data-loading="確認中です。" data-pending="削除処理中です。完了後にログインしてください。" data-deleted="オンラインアカウントを削除しました。再ログイン時は新しいアカウントで開始します。" data-unknown="受付番号が見つからないか、期限が切れています。" data-error="状況を確認できません。しばらくしてからお試しください。"></p></section><section id="email"><h2>ゲームを開けない場合</h2>
+      <p>アプリがなくてもメールで申請できます。プラットフォームを選び、メールアプリで送信してください。CandLEが本人確認の手順と結果を返信します。</p><p><a href="mailto:team_candle@naver.com">team_candle@naver.com</a></p><p>パスワード、ログイントークン、認証・削除コード、身分証明書は送らないでください。</p>
+      <div id="compose" hidden><label for="platform">プラットフォーム</label><select id="platform"><option>Android · Google Play Games</option><option>iOS · Game Center</option><option>Steam</option><option>STOVE</option><option>不明</option></select>
+      <div class="letter"><p id="subject">ピグマリオンのアカウント削除申請</p><p id="body">ピグマリオンのオンラインアカウントと関連する記録の削除を申請します。本人確認の方法を教えてください。</p><p id="selected"></p></div>
+      <div class="row"><a class="choice compose" href="mailto:team_candle@naver.com"><span class="caption">メールを作成</span></a></div></div>
+      <noscript><p>ゲーム名と利用したプラットフォームをメールでお知らせください。</p></noscript></section><div class="row"><a class="choice entry-terms" href="pygmalion-terms-ja.html"><span class="caption">ゲーム利用規約</span></a><a class="choice entry-privacy" href="pygmalion-ja.html"><span class="caption">プライバシーポリシー</span></a></div></div></div><dialog aria-labelledby="confirm-title" aria-describedby="confirm-info" id="confirm"><div class="frame"><div class="plaque"><span class="caption">ご利用案内</span></div><div class="sheet"><h2 id="confirm-title">オンラインアカウントを完全に削除しますか？</h2><p id="confirm-info">申請後の取り消しやオンライン記録の復元はできません。 ログアウトし、オフラインになります。広告と統計もオフになります。</p><div class="row"><button type="button" class="choice" id="cancel"><span class="caption">キャンセル</span></button><button type="button" class="choice" id="send"><span class="caption">完全削除を申請</span></button></div></div></div></dialog></main>
+<footer><span aria-hidden="true" class="icon candle"></span><a href="index.html">CandLE共通プライバシーポリシー (EN)</a><small class="credits" lang="en"><a href="https://poppyworks.itch.io/silver" rel="noreferrer">Silver © Poppy Works · Wolfgang Wozniak</a> / <a href="https://creativecommons.org/licenses/by/4.0/" rel="noreferrer">CC BY 4.0</a> / WOFF2 subset</small></footer></body></html>

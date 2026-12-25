@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#132b52">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'self'; font-src data:; script-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="robots" content="noindex">
+<title>删除账号 · Pygmalion | CandLE</title>
+<link rel="alternate" hreflang="ko" href="pygmalion-delete.html">
+<link rel="alternate" hreflang="en" href="pygmalion-delete-en.html">
+<link rel="alternate" hreflang="es" href="pygmalion-delete-es.html">
+<link rel="alternate" hreflang="ja" href="pygmalion-delete-ja.html">
+<link rel="alternate" hreflang="zh-Hans" href="pygmalion-delete-zh-hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="pygmalion-delete-zh-hant.html">
+<link rel="stylesheet" href="pygmalion.css">
+<script defer src="guide.js"></script></head>
+<body id="top" class="delete"><div class="blueprint" aria-hidden="true"></div><a class="skip" href="#main">跳至正文</a><header><div class="row"><a class="choice back" href="../home-zh-hans.html"><span class="caption">使用指南</span></a><details class="language"><summary class="choice" aria-label="选择语言"><span class="caption">选择语言</span><span lang="zh-Hans">简体中文</span></summary><nav class="choices"><a class="choice" lang="ko" hreflang="ko" href="pygmalion-delete.html"><span class="caption">한국어</span></a><a class="choice" lang="en" hreflang="en" href="pygmalion-delete-en.html"><span class="caption"><span class="letters small"><span class="accessible">English</span><span aria-hidden="true"><i class="smallE"></i><i class="smallN"></i><i class="smallG"></i><i class="smallL"></i><i class="smallI"></i><i class="smallS"></i><i class="smallH"></i></span></span></span></a><a class="choice" lang="es" hreflang="es" href="pygmalion-delete-es.html"><span class="caption">Español</span></a><a class="choice" lang="ja" hreflang="ja" href="pygmalion-delete-ja.html"><span class="caption">日本語</span></a><a class="choice" lang="zh-Hans" hreflang="zh-Hans" href="pygmalion-delete-zh-hans.html" aria-current="page"><span class="caption">简体中文</span></a><a class="choice" lang="zh-Hant" hreflang="zh-Hant" href="pygmalion-delete-zh-hant.html"><span class="caption">繁體中文</span></a></nav></details></div></header>
+<main id="main"><div class="frame"><div class="plaque"><span class="caption">使用指南</span></div><div class="sheet"><div class="lead"><h1>删除账号</h1><p>删除 Pygmalion 在线账号和相关记录。</p><span class="draft">审核稿 · 尚未生效</span>
+      <p><a class="unreleased" href="#email">网页删除码暂未开放，可通过邮件申请删除。</a></p></div>
+      <div class="notice"><p>在线资料、排名、任务记录及共享地图一经删除便无法恢复。设备存档、平台账号、独立云存档及购买权益仍会保留。</p><p>处理期间无法登录。Steam 和 STOVE 需等待旧验证失效，至少约65分钟。处理完毕后重新登录将以新的在线账号开始。</p><p>法律要求或争议处理所需的资料可能单独保留。 <a href="pygmalion-zh-hans.html#retention">查看各类记录的保存期限</a></p>
+      <p id="status-link" hidden><a href="#status">查询删除状态</a></p></div><section id="code-section" data-enabled="false" hidden><h2>网页删除码</h2><p>在游戏中选择设置 → 使用指南 → 删除账号 → 网页删除码。获取后将切换至离线模式。删除码10分钟内仅可使用一次，重新登录后失效。</p>
+      <p id="transfer">最终确认后，一次性删除码将发送至美国的 Firebase 服务器以核实账号。</p><p id="preview" hidden>预览时不会向服务器发送数据。</p>
+      <label for="code">22位一次性删除码</label>
+      <input type="password" id="code" autocomplete="off" autocapitalize="off" spellcheck="false" autocorrect="off" aria-describedby="transfer response">
+      <div class="row"><button type="button" class="choice" id="review"><span class="caption">确认申请内容</span></button></div></section>
+      <p tabindex="-1" role="status" id="response" data-pending="正在发送申请。" data-accepted="删除申请已受理。正在清理在线记录，完成前无法登录。" data-invalid="删除码无效或已过期。请在游戏中重新获取。" data-later="尝试次数过多。请稍后使用新删除码重试。" data-manual="需要核实身份。请使用下方的邮件申请。" data-uncertain="无法确认是否受理。再次申请前请通过下方邮箱查询处理状态。" data-notsent="当前为预览，未发送删除申请。"></p><section id="status" hidden><h2>查询删除状态</h2>
+      <div id="issued" hidden><p>请妥善保存查询码。离开此页面后将无法再次显示。</p><output id="receipt-number" dir="ltr"></output></div><p>请输入申请时收到的查询码。删除完成后7天内仍可查询。请妥善保管，不要分享。</p>
+      <label for="receipt">22位查询码</label><input id="receipt" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" autocorrect="off" aria-describedby="result">
+      <div class="row"><button type="button" class="choice" id="lookup"><span class="caption">查询状态</span></button></div>
+      <p id="result" role="status" data-invalid="请输入22位字母、数字、连字符或下划线。" data-loading="正在查询。" data-pending="正在处理删除。请待处理完成后再登录。" data-deleted="在线账号已删除。重新登录会以新账号开始。" data-unknown="查询码不存在或已过期。" data-error="暂时无法查询。请稍后重试。"></p></section><section id="email"><h2>无法打开游戏？</h2>
+      <p>没有应用也能通过邮件申请。请选择使用的平台，然后在邮件应用中自行发送。CandLE 将回复身份核实步骤及处理结果。</p><p><a href="mailto:team_candle@naver.com">team_candle@naver.com</a></p><p>请勿发送密码、登录令牌、验证码、删除码或身份证件。</p>
+      <div id="compose" hidden><label for="platform">使用的平台</label><select id="platform"><option>Android · Google Play Games</option><option>iOS · Game Center</option><option>Steam</option><option>STOVE</option><option>不确定</option></select>
+      <div class="letter"><p id="subject">申请删除 Pygmalion 账号</p><p id="body">我申请删除 Pygmalion 在线账号和相关记录。请告知如何核实身份。</p><p id="selected"></p></div>
+      <div class="row"><a class="choice compose" href="mailto:team_candle@naver.com"><span class="caption">撰写邮件</span></a></div></div>
+      <noscript><p>请发邮件告知游戏名称和使用的平台。</p></noscript></section><div class="row"><a class="choice entry-terms" href="pygmalion-terms-zh-hans.html"><span class="caption">游戏使用条款</span></a><a class="choice entry-privacy" href="pygmalion-zh-hans.html"><span class="caption">隐私政策</span></a></div></div></div><dialog aria-labelledby="confirm-title" aria-describedby="confirm-info" id="confirm"><div class="frame"><div class="plaque"><span class="caption">使用指南</span></div><div class="sheet"><h2 id="confirm-title">确定要永久删除在线账号吗？</h2><p id="confirm-info">申请提交后无法撤销或恢复在线记录。 将退出登录，切换至离线模式并关闭广告和统计。</p><div class="row"><button type="button" class="choice" id="cancel"><span class="caption">取消</span></button><button type="button" class="choice" id="send"><span class="caption">申请永久删除</span></button></div></div></div></dialog></main>
+<footer><span aria-hidden="true" class="icon candle"></span><a href="index.html">CandLE 通用隐私政策 (EN)</a><small class="credits" lang="en"><a href="https://poppyworks.itch.io/silver" rel="noreferrer">Silver © Poppy Works · Wolfgang Wozniak</a> / <a href="https://creativecommons.org/licenses/by/4.0/" rel="noreferrer">CC BY 4.0</a> / WOFF2 subset</small></footer></body></html>
