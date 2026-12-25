@@ -1,22 +1,7 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>SMS Redirect</title>
-</head>
-<body>
-  <p>Redirecting to SMS... If you are not redirected automatically, <a id="smsLink" href="#">click here to send SMS</a>.</p>
-
-  <script>
-    const urlParams = new URLSearchParams(window.location.search);
-    const phoneNumber = urlParams.get('phone') || 'team_candle@naver.com';
-    const message = urlParams.get('message') || 'Hello, this is a test message!';
-
-    const smsLink = `sms:${phoneNumber}?body=${encodeURIComponent(message)}`;
-
-    document.getElementById('smsLink').href = smsLink;
-
-    window.location.href = smsLink;
-  </script>
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer"><title>CandLE | Pygmalion</title>
+<link rel="stylesheet" href="../PrivacyPolicy/pygmalion.css"></head>
+<body><main class="wrap missing"><h1>CandLE</h1><p>This page is no longer available.</p>
+<div class="languages"><a lang="ko" href="../index.html">한국어</a><a lang="en" href="../home-en.html">English</a><a lang="es" href="../home-es.html">Español</a><a lang="ja" href="../home-ja.html">日本語</a><a lang="zh-Hans" href="../home-zh-hans.html">简体中文</a><a lang="zh-Hant" href="../home-zh-hant.html">繁體中文</a></div>
+<p><a href="mailto:team_candle@naver.com">team_candle@naver.com</a></p></main></body></html>
