@@ -81,7 +81,16 @@ progress::-moz-progress-bar{background:var(--solid)}
 .explain{gap:8px;justify-content:center;margin-top:24px;padding-top:21px;border-top:1px solid var(--line);color:var(--sub);font-size:.9rem;line-height:1.65;word-break:keep-all}
 .explain svg{width:18px;height:18px;color:var(--accent)}
 #alternative{color:var(--accent);display:inline-block;margin-top:12px;font-size:.94rem;text-decoration:underline;text-underline-offset:3px}
-footer{justify-content:center;gap:12px;color:var(--small);padding:14px 15px 30px;font-size:.85rem}
+footer,footer nav{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:2px 20px}
+footer{color:var(--small);padding:8px 16px 22px;font-size:.85rem}
+footer a{display:inline-flex;align-items:center;min-height:40px;color:var(--sub)}
+footer a:hover{text-decoration:underline;text-underline-offset:4px}
+footer a[href="./privacy.html"]{font-weight:700}
+html[lang=ko] footer [lang=en],html[lang=en] footer [lang=ko]{display:none}
+@media(max-width:640px){
+  footer{flex-direction:column-reverse;gap:10px}
+  footer nav{gap:0 16px}
+}
 @media(max-width:540px),(max-height:750px){
   header{padding-block:14px}.brand{font-size:1.3rem;gap:7px}.brand img{height:34px;width:34px}
   main{padding:10px 14px 26px}.panel{border-radius:23px;padding-block:23px}.picture{width:min(93%,285px);margin-bottom:12px}
