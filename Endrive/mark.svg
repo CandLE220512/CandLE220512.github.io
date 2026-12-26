@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" role="img" aria-label="Endrive 5">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#34b2ee"/><stop offset="1" stop-color="#087fbe"/></linearGradient><linearGradient id="ice" x2="0" y2="1"><stop stop-color="#cbf1ff"/><stop offset="1" stop-color="#77ccfa"/></linearGradient></defs>
+<path fill="#137db8" d="M5 71V23Q5 14 14 14H33Q38 14 41 18L47 25H85Q94 25 94 34V72Q94 85 82 85H17Q5 85 5 71Z"/>
+<path fill="url(#ice)" d="M10 33Q10 29 15 29H83Q89 29 89 35V71H10Z"/>
+<path fill="url(#sky)" d="M5 43Q5 36 13 36H88Q96 36 95 44L92 77Q91 86 82 86H17Q8 86 7 77Z"/>
+<path fill="#148bcc" d="M31 32 85 10Q94 7 92 17L84 58 44 41Z"/>
+<g transform="translate(64,34) scale(.84)"><path fill="white" d="M-31-2 25-25Q31-27 30-20L22 19Q21 25 16 22L-3 9Q-6 7-3 4L16-13Q17-15 14-13L-12 3Q-15 5-19 4L-30 0Q-33-1-31-2Z"/></g>
+<path transform="translate(43 63) scale(1.07)" fill="none" stroke="white" stroke-width="5.75" stroke-linecap="round" d="M0 0C-6.2-7.3-9.6-10-14.2-10a10 10 0 0 0 0 20C-4.9 10 4.9-10 14.2-10a10 10 0 0 1 0 20C9.6 10 6.2 7.3 0 0Z"/>
+</svg>

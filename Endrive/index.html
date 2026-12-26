@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="theme-color" content="#f3f8fd">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; worker-src 'self'; frame-src 'self'; connect-src 'self' https://0.peerjs.com wss://0.peerjs.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>Endrive · 파일 다운로드</title>
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <header>
+    <a href="./" class="brand"><img src="./mark.svg" alt="" width="40" height="40">Endrive</a>
+    <div class="tools">
+      <button id="lang" type="button" aria-label="Language">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18 5-5 5-13 0-18z"/></svg>
+        <span>English</span>
+      </button>
+      <button type="button" id="mode" aria-label="테마 전환">
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13.2A9 9 0 0 1 10.8 3.1 9 9 0 1 0 20.8 13.2Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section class="panel" aria-labelledby="title" data-state="connecting">
+      <div class="picture" aria-hidden="true">
+        <svg viewBox="0 0 360 184" class="scene" fill="none">
+          <defs>
+            <linearGradient id="front" x2=".45" y2=".96"><stop stop-color="#53c6ff"/><stop offset=".65" stop-color="#1698e3"/><stop offset="1" stop-color="#107bca"/></linearGradient>
+            <linearGradient id="sheet" x2=".3" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d8efff"/></linearGradient>
+            <linearGradient id="halo" x2="0" y2="1"><stop stop-color="#94daff" stop-opacity=".33"/><stop offset="1" stop-color="#60beff" stop-opacity=".04"/></linearGradient>
+          </defs>
+          <circle cx="180" cy="92" r="88" fill="url(#halo)"/>
+          <circle cx="180" cy="92" r="69" stroke="#88cbff" stroke-opacity=".35" stroke-dasharray="1 5"/>
+          <path d="M24 118C52 80 86 92 77 111S44 87 91 73C139 59 178 102 234 73S278 36 288 35" stroke="#5dbaf3" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 6"/>
+          <g class="plane">
+            <path d="M273 27 316 10Q321 8 320 14L312 48Q311 52 307 49L293 40Z" fill="#169de3"/>
+            <path d="m271 30 44-19-30 24-13-2q-5-1-1-3" fill="#83d7ff"/>
+            <path d="m285 35 31-24-24 27-5 12Z" fill="#e3f5ff"/><path d="m292 38-5 12 11-8Z" fill="#0876ba"/>
+          </g>
+          <path d="M58 53h39c12 0 12-15 0-15-3-19-30-18-32 1C50 36 49 53 58 53Z" fill="#aedfff" fill-opacity=".55"/>
+          <path d="M267 136h50c14 0 14-18 1-19-2-23-34-22-39-1-18-5-24 20-12 20Z" fill="#b1e4ff" fill-opacity=".52"/>
+          <path d="M102 9v12m-6-6h12m166 67v10m-5-5h10M87 134v8m-4-4h8" stroke="#6bc4fc" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="249" cy="25" r="3" fill="#61b9ef"/><circle cx="325" cy="77" r="2.5" fill="#94d6ff"/><circle cx="52" cy="71" r="2" fill="#61b9ef"/>
+          <ellipse cx="180" cy="164" rx="77" ry="7" fill="#289be6" opacity=".13"/>
+          <g class="folder">
+            <path d="M111 130V61q0-11 11-11h33q6 0 11 6l6 7h62q13 0 13 13v58q0 14-14 14H126q-15 0-15-18" fill="#1179bf"/>
+            <g transform="rotate(9 190 69)"><rect x="148" y="34" width="85" height="99" rx="9" fill="#9ddcff"/></g>
+            <g transform="rotate(-7 176 70)">
+              <path d="M134 133V32q0-7 8-7h60l19 20v84Z" fill="url(#sheet)" stroke="#c6e7fb"/>
+              <path d="M202 25v13q0 7 7 7h12Z" fill="#aadaff"/>
+              <path d="M149 48h31m-31 12h52m-52 12h42" stroke="#a3d6f8" stroke-width="5" stroke-linecap="round"/>
+            </g>
+            <path d="M108 92q-1-10 10-10h124q11 0 10 11l-6 51q-1 11-14 11H128q-13 0-14-11Z" fill="url(#front)"/>
+            <path d="M110 88q2-5 9-5h121q9 0 11 6" stroke="#7dd5ff" stroke-width="2" stroke-linecap="round"/>
+            <path d="M180 119c-8-10-13-14-20-14a14 14 0 1 0 0 28c13 0 27-28 40-28a14 14 0 0 1 0 28c-7 0-12-4-20-14Z" stroke="white" stroke-width="7" stroke-linecap="round"/>
+          </g>
+          <g id="seal"><circle cx="240" cy="141" r="24" fill="currentColor"/><circle cx="240" cy="141" r="20" fill="var(--seal)"/><g id="badge" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></g></g>
+        </svg>
+      </div>
+      <div class="copy" aria-live="polite">
+        <h1 id="title">Endrive</h1>
+        <p id="description"></p>
+      </div>
+      <div id="validity" hidden>
+        <div class="deadline">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <span id="expiryLabel"></span>
+          <time id="expiryTime"></time>
+        </div>
+        <p id="remaining"></p>
+      </div>
+      <form id="form" autocomplete="off" hidden>
+        <div id="entry" hidden>
+          <input id="field" type="text" required aria-label="링크" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off">
+          <button type="button" id="eye" aria-label="비밀번호 표시" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12"/><circle cx="12" cy="12" r="3"/><path id="slash" d="M4 4l16 16" hidden/></svg>
+          </button>
+        </div>
+        <p role="alert" id="error" hidden></p>
+        <button class="primary" type="submit" id="submit"></button>
+      </form>
+      <div id="loading" hidden><i></i></div>
+      <div id="transfer" hidden>
+        <div class="progress-label"><span id="progressText"></span><strong id="percent"></strong></div>
+        <progress max="100" value="0" id="bar"></progress>
+        <div class="stats"><span id="count"></span><span id="speed"></span></div>
+        <button type="button" id="cancel"></button>
+      </div>
+      <div class="explain">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 3v5c0 5-3 8-8 10-5-2-8-5-8-10V6z"/><path d="m8.5 11.5 2.5 2.6 4.7-4.8"/></svg>
+        <span id="note"></span>
+      </div>
+      <a id="alternative" referrerpolicy="no-referrer" hidden rel="noreferrer noopener" target="_blank">FilePizza</a>
+    </section>
+    <noscript>파일을 받으려면 JavaScript를 켜세요.</noscript>
+  </main>
+  <footer><span>© Endrive</span><span aria-hidden="true">·</span><a href="./licenses/index.txt" target="_blank" rel="noopener" id="license">오픈소스 라이선스</a></footer>
+</body>
+</html>
